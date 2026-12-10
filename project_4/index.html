@@ -34,17 +34,17 @@
 
             <!--journals-->
             <div class="mainContent-cntnr"> 
-                <button class="journal-cover_1" type="button"> <!--journal 1-->
+                <button class="journal-cover_1" type="button" aria-label="Asia journal"> <!--journal 1-->
                 </button>
-                <button class="journal-cover_2" type="button"> <!--journal 2-->
+                <button class="journal-cover_2" type="button" aria-label="Africa journal"> <!--journal 2-->
                 </button>
-                <button class="journal-cover_3" type="button"> <!--journal 3-->
+                <button class="journal-cover_3" type="button" aria-label="Europe journal"> <!--journal 3-->
                 </button>
-                <button class="journal-cover_4" type="button"> <!--journal 4-->
+                <button class="journal-cover_4" type="button" aria-label="North America journal"> <!--journal 4-->
                 </button>
-                <button class="journal-cover_5" type="button"> <!--journal 5-->
+                <button class="journal-cover_5" type="button" aria-label="South America journal"> <!--journal 5-->
                 </button>
-                <button class="journal-cover_6" type="button"> <!--journal 6-->
+                <button class="journal-cover_6" type="button" aria-label="Australia journal"> <!--journal 6-->
                 </button>
 
             </div>
@@ -57,6 +57,7 @@
                         type="search"
                         id="cryptidSearch"
                         placeholder="search cryptid..."
+                        aria-label="Search cryptids by name"
                     >
                     <button class="viewAll-btn" type="button">View All</button>
                     <p class="hidden" id="no-results-msg">No result...cryptid not discovered yet.</p>
@@ -79,7 +80,7 @@
 
         <!--ON-CLICK JOURNAL VIEW-->
         <section id="journal-view" class="hidden">
-            <button type="button" id="back-button"></button>
+            <button type="button" id="back-button" aria-label="Back to journals"></button>
             <div class="journal-position"> <!--new div to make a class in order to control the position of the journal when it is in the opened state-->
                 <img class="singleJournal-view-tip" src="Images/singleJournal-view-tip.png" alt="Flip through the field journal to learn more about each cryptid."> 
                 <div id="inside-journals">
@@ -109,7 +110,7 @@
         <!--VIEW ALL BUTTON CLICKED VIEW-->
         <section id="view-all-view" class="hidden">
             <h1 class ="viewAll-heading">All cryptids</h1>
-            <button type="button" id="viewAll-back-button"></button> <!--back button for view all view-->
+            <button type="button" id="viewAll-back-button" aria-label="Back to journals"></button> <!--back button for view all view-->
             <div class="search-cntnr viewAll-search-row"> <!--search row allows machine to be placed next to the sticky note-->
             <div class="search-box">
                 <img class="search-machine" src="Images/search-machine.png" alt="search machine"> <!--SOURCE: https://ca.pinterest.com/pin/4599230871441130048/ -->
@@ -118,6 +119,7 @@
                     type="search"
                     id="viewAllSearch"
                     placeholder="search cryptid..."
+                    aria-label="Search cryptids by name"
                 >
                 <p class="hidden" id="viewAll-no-results-msg">No result...cryptid not discovered yet.</p>
             </div>
@@ -133,7 +135,7 @@
 
         <!--ON-CLICK SINGlE CARD VIEW-->
         <section id="single-card-view" class="hidden">
-            <button type="button" id="single-card-back-button"></button> <!--back button for single card view-->
+            <button type="button" id="single-card-back-button" aria-label="Back to all cryptids"></button> <!--back button for single card view-->
             <!--expanded card content-->
             <div class="single-card-cntnr">
                 <h2 class="singleCard-header">Cryptid Name</h2>
@@ -144,7 +146,7 @@
 
         <!--MAP BUTTON CLICKED VIEW-->
         <section id="map-view" class="hidden">
-            <button type="button" id="mapView-back-button"> </button> <!--back button for map view-->
+            <button type="button" id="mapView-back-button" aria-label="Close map"> </button> <!--back button for map view-->
             <!--one cryptid card-->
             <div class="map-fullsize" id="leaflet-map"> </div> <!--the map for Leaflet-->
         </section>
