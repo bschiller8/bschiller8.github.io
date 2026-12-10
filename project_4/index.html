@@ -14,7 +14,13 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-        <!--end of code for font from Google for main content-->
+        <!--------------------------------------------------------------------------------------------------------------------------------------------------->
+        <!--code from leaflet.js-->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+            integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+            crossorigin=""/>
+        <!---------------------------------------------------------------------------------------------------------------------------------------------------->
+
     </head>
 
 
@@ -23,73 +29,139 @@
         <section class="main-screen">
             <!--header-->
             <header class="header">
-                <h1 class="title">Cryptids</h1>
+                <h1 class="title">Cryptid Notes</h1>
             </header>
-
-            <img class="coffee-stain" src="Images/coffee-stain.png" alt="coffee stain decoration"> <!--SOURCE: https://ca.pinterest.com/pin/386324474291811071/-->
-
-
-            <!--searching functions-->
-            <div class="search-cntnr"> 
-                <div class="search-box">
-                    <input
-                        class="searchInput"
-                        type="search"
-                        id="cryptidSearch"
-                        placeholder="search for a cryptid..."
-                    >
-                </div>
-
-                <button class="viewAll-btn" type="button">View All</button>
-
-            </div>
 
             <!--journals-->
             <div class="mainContent-cntnr"> 
                 <button class="journal-cover_1" type="button"> <!--journal 1-->
-                    <span class="continentName"></span>
                 </button>
                 <button class="journal-cover_2" type="button"> <!--journal 2-->
-                    <span class="continentName"></span>
                 </button>
                 <button class="journal-cover_3" type="button"> <!--journal 3-->
-                    <span class="continentName"></span>
+                </button>
+                <button class="journal-cover_4" type="button"> <!--journal 4-->
+                </button>
+                <button class="journal-cover_5" type="button"> <!--journal 5-->
+                </button>
+                <button class="journal-cover_6" type="button"> <!--journal 6-->
                 </button>
 
+            </div>
+            <!--searching functions-->
+            <div class="search-cntnr"> 
+                <div class="search-box">
+                    <img class="search-machine" src="Images/search-machine.png" alt="search machine"> <!--SOURCE: https://ca.pinterest.com/pin/4599230871441130048/ -->
+                    <input
+                        class="searchInput"
+                        type="search"
+                        id="cryptidSearch"
+                        placeholder="search cryptid..."
+                    >
+                    <button class="viewAll-btn" type="button">View All</button>
+                    <p class="hidden" id="no-results-msg">No result...cryptid not discovered yet.</p>
+                </div>
+                <div class="search-tip-cntnr"> 
+                    <img class="tip-sticky" src="Images/tip-sticky.png" alt="tip sticky note"> <!--SOURCE: https://ca.pinterest.com/pin/727401777353526020/ -->
+                    <!--making the map button-->
+                    <button class="open-map-button" type="button" aria-label="Open map"> <!--SOURCE:https://www.loc.gov/resource/g3200.ct009330/? -->
+                        <span class="map-paper"> 
+                            <span class= "map-panel-left map-panel"></span>
+                            <span class= "map-panel-middle map-panel"></span>
+                            <span class= "map-panel-right map-panel"></span>
+                        </span>
+
+                    </button>
+                </div>
             </div>
 
         </section>
 
         <!--ON-CLICK JOURNAL VIEW-->
         <section id="journal-view" class="hidden">
-            <button type="button" id="back-button">
-                Back
-            </button>
+            <button type="button" id="back-button"></button>
             <div class="journal-position"> <!--new div to make a class in order to control the position of the journal when it is in the opened state-->
+                <img class="singleJournal-view-tip" src="Images/singleJournal-view-tip.png" alt="Flip through the field journal to learn more about each cryptid."> 
                 <div id="inside-journals">
                     <div class="journalCover-clicked pages"></div>
                     <div class ="journal-page pages">
-                        <h2>Cryptid Name</h2>
-                        <p>description of cryptid blah blah blah</p>
+                        <!--pages for stPageFlip-->
+                        <h2>Cryptid Name</h2> <!--placeholder title for stPageFlip-->
+                        <p>description of cryptid blah blah blah</p> <!--placeholder description for stPageFlip-->
                     </div>
 
                     <div class ="journal-page pages">
-                        <h2>Cryptid Name</h2>
-                        <p>description of cryptid blah blah blah</p>
+                        <h2>Cryptid Name</h2> <!--placeholder title for stPageFlip-->
+                        <p>description of cryptid blah blah blah</p> <!--placeholder description for stPageFlip-->
                     </div>
+                </div>
+                <div class="journal-nav" hidden>
+                    <button class="journalNavigation-button journalNavigation-left" type="button" aria-label="Previous page">
+                        <img src="Images/prev-page-nav.png"> <!--journal nav left arrow button-->
+                    </button>
+                    <button class="journalNavigation-button journalNavigation-right" type="button" aria-label="Next page">
+                        <img src="Images/next-page-nav.png"><!--journal nav right arrow button-->
+                    </button>
                 </div>
             </div>
         </section>
 
-    <!--links stPageFlip to html file-->
-    <script src="Libraries/page-flip.browser.js">
+        <!--VIEW ALL BUTTON CLICKED VIEW-->
+        <section id="view-all-view" class="hidden">
+            <h1 class ="viewAll-heading">All cryptids</h1>
+            <button type="button" id="viewAll-back-button"></button> <!--back button for view all view-->
+            <div class="search-cntnr viewAll-search-row"> <!--search row allows machine to be placed next to the sticky note-->
+            <div class="search-box">
+                <img class="search-machine" src="Images/search-machine.png" alt="search machine"> <!--SOURCE: https://ca.pinterest.com/pin/4599230871441130048/ -->
+                <input
+                    class="searchInput"
+                    type="search"
+                    id="viewAllSearch"
+                    placeholder="search cryptid..."
+                >
+                <p class="hidden" id="viewAll-no-results-msg">No result...cryptid not discovered yet.</p>
+            </div>
+            <img
+                class="viewAll-tip"
+                src="Images/viewAll-tip.png"
+                alt="Scroll through the cryptids and select one to learn more."
+            >
+            </div>
+            <!--one cryptid card-->
+            <div class="cards-cntnr"> </div> <!--code for content in this container is in javascript file-->
+        </section>
 
-    </script>
+        <!--ON-CLICK SINGlE CARD VIEW-->
+        <section id="single-card-view" class="hidden">
+            <button type="button" id="single-card-back-button"></button> <!--back button for single card view-->
+            <!--expanded card content-->
+            <div class="single-card-cntnr">
+                <h2 class="singleCard-header">Cryptid Name</h2>
+                <img class="singleCardCryptid-img" src="Images/cryptid-image.jpg" alt="Cryptid Image">
+                <p class="singleCardCryptid-descript">Description of the cryptid goes here.</p>
+            </div> 
+        </section>
+
+        <!--MAP BUTTON CLICKED VIEW-->
+        <section id="map-view" class="hidden">
+            <button type="button" id="mapView-back-button"> </button> <!--back button for map view-->
+            <!--one cryptid card-->
+            <div class="map-fullsize" id="leaflet-map"> </div> <!--the map for Leaflet-->
+        </section>
+
+    <!--links gsap to html file-->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+
+    <!--links Leaflet to html file-->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""></script>
+
+    <!--links stPageFlip to html file-->
+    <script src="Libraries/page-flip.browser.js"></script>
 
     <!-- links script.js to html file (placed here because it needs to be loaded after the html has been loaded and html reads top to bottom)-->
-    <script src="script.js"> 
-
-    </script>
+    <script src="script.js"> </script>
 
     </body>
 

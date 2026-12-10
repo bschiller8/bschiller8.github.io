@@ -3,14 +3,28 @@
 body {
     background-image: url(Images/bkgd.png); /* SOURCE: I made this image in Canva from Canva clipart*/
     background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+body:has(#journal-view:not(.hidden)),
+body:has(#view-all-view:not(.hidden)),
+body:has(#single-card-view:not(.hidden)) {
+    background-image: url("Images/blank-bkgd.png");
 }
 
 .header {
     color: #333;
 }
 
-.hidden{
+.hidden {
     display: none;
+}
+
+.journal-filtered-out {
+    visibility: hidden;
 }
 
 /*TITLE*/
@@ -29,40 +43,100 @@ body {
 .main-screen{
     position: relative;
 }
-.coffee-stain{
-    position: absolute;
-    width: 200px;
-    top: 30px;
-    right: 30px;
-    pointer-events: none;
-}
 
 
 
 
 /*SEARCHING FUNCTIONS*/
 .search-cntnr{
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+.search-box {
+    position: relative;
+    width: min(420px, 100%);
 }
 
-.search-box{
-
+.search-machine {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.searchInput{
-    height: 30px;
+.search-tip-cntnr{
+    position:relative;
+}
+
+.tip-sticky{
     width: 300px;
-    border-radius: 0px;
 }
 
-.searchInput:hover{
-
+.searchInput {
+    left: 33%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+    width: 45%;
+    box-sizing: border-box;
+    background: transparent;
+    border: 0.1px solid #157914;
+    text-align: left;
+    padding-left: 1px;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+.searchInput:focus {
+    outline: none;
+}
+.searchInput::placeholder {
+    color: #19a117;
+    opacity: 1;
+    text-align: center;
+    letter-spacing: 1px;
+}
+.searchInput:focus::placeholder {
+    color: transparent;
 }
 
 .viewAll-btn{
-    margin-top: 10px;
+    right: 45%;
+    bottom: 25%;
+    padding: 3px 5px;
+    background: transparent;
+    border: none;
+    text-decoration: underline;
     cursor: pointer;
+    letter-spacing: 1px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: transparent;
+    border: 0.1px solid #157914;
+}
+.viewAll-btn:focus-visible {
+    outline: 1px solid #a6f78c;
+}
+
+#no-results-msg, #viewAll-no-results-msg {
+    top: 53%;
+    left: 33%;
+    transform: translate(-50%, -50%);
+    width: 45%;
+    margin: 0;
+    font-size: 0.75rem;
+    text-align: center;
+    letter-spacing: 0.7px;
+}
+
+.searchInput,
+.viewAll-btn,
+#no-results-msg,
+#viewAll-no-results-msg{
+    font-family: "Courier Prime", monospace;
+    font-style: normal;
+    color: #19a117;
+    position: absolute;
 }
 
 
@@ -71,6 +145,7 @@ body {
 .mainContent-cntnr{
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     margin-top: 40px;
     justify-content: center;
     align-items: center;
@@ -79,55 +154,122 @@ body {
 }
 
 .cards-cntnr{
-
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 1120px;
+    box-sizing: border-box;
+    padding-inline: 16px;
 }
 
 .journal-cover_1{
     width: 250px;
     aspect-ratio: 735 / 979;
-    background-image: url("Images/journal_1.jpg"); /*SOURCE: https://ca.pinterest.com/pin/825918019198101727/ */
+    background-image: url("Images/journal_1.png"); /*SOURCE: https://ca.pinterest.com/pin/825918019198101727/ */
     background-size: cover;
     border: none;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
     padding: 0;
     cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    rotate: -8deg;
 }
 .journal-cover_1:hover{
     transform: scale(1.05);
     transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48) /*adds shadow on hover to give illusion it's being picked up*/
 }
 
 .journal-cover_2{
     width: 250px;
     aspect-ratio: 735 / 979;
-    background-image: url("Images/journal_2.jpg"); /*SOURCE: https://ca.pinterest.com/pin/809944314280828728/ */
+    background-image: url("Images/journal_2.png"); /*SOURCE: https://ca.pinterest.com/pin/809944314280828728/ */
     background-size: cover;
     border: none;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
     padding: 0;
     cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    
 }
 .journal-cover_2:hover{
     transform: scale(1.05);
     transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48)
 }
 
 .journal-cover_3{
     width: 250px;
     aspect-ratio: 735 / 979;
-    background-image: url("Images/journal_3.jpg"); /*SOURCE: https://ca.pinterest.com/pin/825918019198101718/ */
+    background-image: url("Images/journal_3.png"); /*SOURCE: https://ca.pinterest.com/pin/825918019198101718/ */
     background-size: cover;
     border: none;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
     padding: 0;
     cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    rotate: 8deg;
 }
 .journal-cover_3:hover{
     transform: scale(1.05);
     transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48)
+}
+
+.journal-cover_4{
+    width: 250px;
+    aspect-ratio: 735 / 979;
+    background-image: url("Images/journal_4.png"); /*SOURCE: https://ca.pinterest.com/pin/4595079109931197056/ */
+    background-size: cover;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 0;
+    cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    rotate: -8deg;
+}
+.journal-cover_4:hover{
+    transform: scale(1.05);
+    transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48) /*adds shadow on hover to give illusion it's being picked up*/
+}
+
+.journal-cover_5{
+    width: 250px;
+    aspect-ratio: 735 / 979;
+    background-image: url("Images/journal_5.png"); /*SOURCE: https://ca.pinterest.com/pin/4595079109931197056/ */
+    background-size: cover;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 0;
+    cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    rotate: -8deg;
+}
+.journal-cover_5:hover{
+    transform: scale(1.05);
+    transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48) /*adds shadow on hover to give illusion it's being picked up*/
+}
+
+.journal-cover_6{
+    width: 250px;
+    aspect-ratio: 735 / 979;
+    background-image: url("Images/journal_6.png");
+    background-size: cover;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 0;
+    cursor: pointer; /*makes it so the cursor changes to pointer when hovering*/
+    rotate: 8deg;
+}
+.journal-cover_6:hover{
+    transform: scale(1.05);
+    transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48) /*adds shadow on hover to give illusion it's being picked up*/
 }
 
 .countryName{
@@ -135,7 +277,31 @@ body {
 }
 
 /*WHEN ONE JOURNAL IS CLICKED*/
+.singleJournal-view-tip{
+    position: absolute;
+    width: 350px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 300px;
+
+}
+
+#back-button{
+    width: 150px;
+    height: 150px;
+    padding: 0;
+    border: none;
+    background: transparent url("Images/back-arrow.png") center / contain no-repeat;
+    cursor: pointer;
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
+}
+
+
 #journal-view{
+    position: relative;
 }
 
 #inside-journals{
@@ -167,9 +333,236 @@ body {
     font-family: "Courier Prime", monospace;
     font-weight: 400;
     font-style: normal;
-    color: rgb(54, 54, 54)
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: rgb(54, 54, 54);
+    margin: 100px;
 }
 .journal-page h2{
+    text-align: center;
+    font-family: "Courier Prime", monospace;
+    font-weight: 700;
+    font-style: normal;
+    color: rgb(54, 54, 54);
+    margin: 0 0 20px;
+    font-size: 1.75rem;
+}
+
+.journal-page img{
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 320px);
+    max-height: 240px;
+    object-fit: contain;
+    margin: 24px auto 0;
+}
+
+.journal-position{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+.journal-navigation:not([hidden]) {
+    display: flex;
+    gap: 16px;
+}
+
+.journalNavigation-button{
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding-bottom: 40px;
+}
+
+.journalNavigation-button img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cover-one{
+    background-image: url("Images/journal_1.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.cover-two{
+    background-image: url("Images/journal_2.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.cover-three{
+    background-image: url("Images/journal_3.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.cover-four{
+    background-image: url("Images/journal_4.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.cover-five{
+    background-image: url("Images/journal_5.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.cover-six{
+    background-image: url("Images/journal_6.png");
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/*WHEN A JOURNAL IS BEING FLIPPED THROUGH*/
+.journal-nav button {
+   
+}
+
+/*WHEN VIEW ALL IS CLICKED*/
+#view-all-view{
+    position: relative;
+}
+
+.viewAll-search-row {
+    width: 100%;
+    box-sizing: border-box;
+    padding-inline: 16px;
+    flex-wrap: wrap;
+}
+
+#view-all-view:not(.hidden){ /*the :not(.hidden) is so this styling only applies when the view all view is visible (needed becasue flexbox is prioritized if not)*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.viewAll-heading{ /*same as title from main content view*/
+    /*code for font from Google*/
+    font-family: "Road Rage", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* end of code for font from Google*/
+    font-size: 150px;
+    letter-spacing: 5px;
+    text-align: center;
+    color: #333;
+    margin: 12px 0 0;
+    padding-inline: 56px;
+    font-size: clamp(40px, 11vw, 150px);
+}
+
+#viewAll-back-button {
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    border: none;
+    background: transparent url("Images/back-arrow.png") center / contain no-repeat;
+    cursor: pointer;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: clamp(44px, 8vw, 100px);
+    height: clamp(44px, 8vw, 100px);
+}
+
+.viewAll-tip{
+    width: clamp(220px, 30vw, 320px);
+    max-width: 90%;
+    height: auto;
+}
+
+/*CRYPTID CARDS*/
+.cryptid-card{ /*same as journal-page but I made it smaller*/
+    width: min(250px, 100%);
+    aspect-ratio: 735 / 979;
+    box-sizing: border-box;
+    padding: 20px 16px 24px;
+
+    display: grid;
+    grid-template-rows: minmax(44px, auto) minmax(0, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 10px;
+
+    background-image: url("Images/journal-page.jpg");
+    background-size: cover;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cryptid-card:hover{
+    transform: scale(1.05);
+    transition: all 0.3s;
+    box-shadow: 10px 22px 22px rgba(45, 27, 12, 0.48)
+}
+
+.cryptid-card > span,
+.single-card-header{
+    text-align: center;
+    font-family: "Courier Prime", monospace;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    color: rgb(54, 54, 54)
+}
+
+.cryptid-card[hidden] {
+    display: none;
+}
+
+.cardCryptid-image{
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+
+/*WHEN ONE CARD IS CLICKED (SINGLE CARD VIEW)*/
+#single-card-back-button{
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    border: none;
+    background: transparent url("Images/back-arrow.png") center / contain no-repeat;
+    cursor: pointer;
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: clamp(44px, 8vw, 100px);
+    height: clamp(44px, 8vw, 100px);
+}
+
+.single-card-cntnr{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    aspect-ratio: 735 / 979;
+    background-image: url("Images/journal-page.jpg"); /*same as cryptid card image but a little bigger*/
+    background-size: cover;
+    border: none;
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-inline: auto; /*centers the card*/
+    margin-top: 80px;
+}
+
+.single-card-cntnr:hover{
+
+}
+
+.singleCard-header{
     text-align: center;
     font-family: "Courier Prime", monospace;
     font-weight: 700;
@@ -177,25 +570,206 @@ body {
     color: rgb(54, 54, 54)
 }
 
-.journal-position{
+.singleCardCryptid-img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(100%, 320px);
+    max-height: 240px;
+    object-fit: contain;
+}
+
+.singleCardCryptid-descript{
+    text-align: center;
+    font-family: "Courier Prime", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.05rem;
+    color: rgb(54, 54, 54);
+    margin: 16px 24px 24px;
+    align-self: stretch;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/*FOR MAP BUTTON*/
+/*for the map butotn on the main view/page (CHATGPT helped me with this. It was hard figuring out the exact values I should use and how exactly to get the flaps to look and function how I was imagining.*/
+.open-map-button{
+    position: absolute;
+    left: 100%;
+    margin-left: 100px;
+    top: -225px;
+    width: 180px;
+    height: 450px;
+    background: transparent;
+    border: none;
+    rotate: -20deg;
+}
+.open-map-button:hover{
+    cursor: pointer;
+
+}
+
+
+.map-paper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /*gives the spans inside the button equal-sized areas to draw into*/
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 420px;
+    aspect-ratio: 3 / 2;
+    transform: translate(-50%, -50%);
+
+    perspective: 800px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.map-panel{
+    background-image: url(Images/map.png);
+    background-size: 300% 100%;
+    background-repeat: no-repeat;
+}
+
+.map-panel-left{
+    background-position: left center;
+    /*making the map look folded*/
+    transform-origin: right center; /*tri-fold hinge*/
+    transform: rotateY(160deg);
+    transition: transform 0.8s ease;
+}
+
+.map-panel-middle{
+    background-position: center center;
+}
+.map-panel-right{
+    background-position: right center;
+    /*making the map look folded*/
+    transform-origin: left center; /*tri-fold hinge*/
+    transform: rotateY(-160deg);
+    transition: transform 0.8s ease;
+}
+
+.open-map-button:hover .map-panel-left, /*makes the entire button the hover trigger so that the flaps move together and aren't independently triggered by the cursor*/
+.open-map-button:hover .map-panel-right{
+    transform: rotateY(0deg); /*returns it back to its original state (0deg)*/
+}
+
+.open-map-button:hover .map-paper {
+    transform: translate(-50%, -50%) scale(1.08);
+    filter: drop-shadow(0 16px 16px rgb(45 27 12 / 35%));
+}
+
+/*WHEN MAP IS CLICKED*/
+#leaflet-map{
+    margin-inline: auto;
+    width: 85%;
+    max-width: 1050px;
+    height: clamp(320px, 60vh, 500px);
+    margin-inline: auto;
+    box-sizing: border-box;
+
+    background-color: #f2e4c6;
+    border: 14px solid #f2e4c6;
+    outline: 1px solid #896b48;
+    box-shadow: 0 8px 20px rgb(57 37 20 / 28%);
+}
+
+#leaflet-map .leaflet-tile-pane{
+    filter: sepia(35%) saturate(65%);
+}
+
+#map-view:not(.hidden){
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
     display: flex;
     justify-content: center;
+    align-items: center;
+    background: rgb(137 107 72 / 75%);
 }
 
-.cover-one{
-    background-image: url("Images/journal_1.jpg");
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+#mapView-back-button{
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    border: none;
+    background: transparent url("Images/back-arrow.png") center / contain no-repeat;
+    cursor: pointer;
 }
 
-.cover-two{
-    background-image: url("Images/journal_2.jpg");
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+.cryptid-popup-name{
+    font-family: "Courier Prime", monospace;
+    font-size: 1rem;
+    font-weight: 700;
 }
 
-.cover-three{
-    background-image: url("Images/journal_3.jpg");
-    border-top-right-radius: 10px;
-    border-bottom-right-radius: 10px;
+/* Responsive layout */
+.main-screen,
+#journal-view,
+#view-all-view,
+#single-card-view {
+    width: 1440px;
+    margin-inline: auto;
+    zoom: var(--layout-scale, 1);
+}
+
+#single-card-view:not(.hidden) {
+    position: relative;
+    display: flow-root;
+}
+
+/* Keep these at their desktop sizes before scaling the view */
+.viewAll-heading {
+    font-size: 150px;
+}
+
+#viewAll-back-button,
+#single-card-back-button {
+    width: 100px;
+    height: 100px;
+}
+
+.viewAll-tip {
+    width: 320px;
+}
+
+.map-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 1440px;
+    height: 800px;
+    zoom: var(--map-scale, 1);
+}
+
+#leaflet-map {
+    height: 480px;
+}
+
+#inside-journals .journal-page img {
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: min(72%, 320px);
+    height: 32%;
+    max-height: 240px;
+    margin: 0 auto;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+#inside-journals .journal-page p {
+    width: 80%;
+    max-height: 42%;
+    margin: 12px auto 0;
+    overflow-y: auto;
 }

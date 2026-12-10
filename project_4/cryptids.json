@@ -6,198 +6,504 @@
         "continent": "Asia",
         "description": "A creature from Malay mythology that follows visitors up the Tower of Victory. It becomes more solid and glows blue as it climbs, but can only achieve perfection by reaching the top with a spiritually enlightened person.",
         "image": "Images/Cryptids/a-bao-a-qu.png",
-        "source": "https://cryptidz.fandom.com/wiki/%C3%81_Bao_A_Qu"
+        "source": "https://cryptidz.fandom.com/wiki/%C3%81_Bao_A_Qu",
+        "coordinates": [
+            24.89,
+            74.65
+        ]
     },
-
     {
         "id": "a-mi-kuk",
         "name": "A-Mi-Kuk",
         "location": "Coastal regions of Alaska",
         "continent": "North America",
         "description": "A creature from Yup’ik oral traditions described as massive and heavy-bodied, with smooth, slimy skin and four human-like arms instead of legs. It is said to travel through water and underground, emerging in lakes or coastal areas. Stories portray it as a fearsome predator and a warning about dangerous waters.",
-        "image": null,
-        "source": null
+        "image": "Images/Cryptids/noImage.png",
+        "source": null,
+        "coordinates": [
+            60.4,
+            -166.2
+        ]
     },
-
     {
         "id": "aatxe",
         "name": "Aatxe",
         "location": "Basque Country",
         "continent": "Europe",
         "description": "A cave-dwelling spirit from Basque mythology whose name means \"Young Bull.\" It usually appears as a young red bull but can shapeshift into a man. It emerges at night, especially during storms, to attack criminals and malevolent people. It also protects people by keeping them home when danger is near and is sometimes associated with the goddess Mari.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/2/28/Aatxe.png/revision/latest?cb=20161209164446",
-        "source": "https://cryptidz.fandom.com/wiki/Aatxe"
+        "image": "Images/Cryptids/Aatxe.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Aatxe",
+        "coordinates": [
+            43.1,
+            -2.4
+        ]
     },
-
     {
         "id": "abada",
         "name": "Abada",
         "location": "Angola and the Congo, Africa",
         "continent": "Africa",
         "description": "A legendary African unicorn with varying descriptions. One account describes a creature larger than a horse, with a deer-like head and two horns, one on its forehead and another on its nose. Another describes an ox-sized animal whose males have a single forehead horn. The name was also an old Portuguese term for a rhinoceros.",
-        "image": null,
-        "source": "https://cryptidz.fandom.com/wiki/Abada"
+        "image": "Images/Cryptids/noImage.png",
+        "source": null,
+        "coordinates": [
+            -6.3,
+            15.3
+        ]
     },
-
     {
         "id": "abaia",
         "name": "Abaia",
         "location": "Freshwater lakes in Fiji, the Solomon Islands, and Vanuatu",
-        "continent": "Oceania",
+        "continent": "Australia",
         "description": "A huge magical eel from Melanesian mythology that considers the creatures in its lake its children. It fiercely protects them, using its powerful tail to create waves that overwhelm people attempting to catch fish. In another version, it summons rainstorms and floods to punish anyone who harms the lake's creatures.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/f/f1/Abaia.jpg/revision/latest?cb=20170403125126",
-        "source": "https://cryptidz.fandom.com/wiki/Abaia"
+        "image": "Images/Cryptids/abaia.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abaia",
+        "coordinates": [
+            -17.7,
+            178.0
+        ]
     },
-
     {
         "id": "abarimon",
         "name": "Abarimon",
         "location": "Himalayan Mountains, India",
-        "continent":"Asia",
+        "continent": "Asia",
         "description": "A legendary race of humanoids with backward-facing feet who could run at great speed. They were said to live alongside wild animals in a Himalayan valley and fiercely resist capture. According to folklore, they could breathe only the special air of their own valley, preventing them from leaving.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/c/cc/Abarimon.jpg/revision/latest?cb=20171219091036",
-        "source": "https://cryptidz.fandom.com/wiki/Abarimon"
+        "image": "Images/Cryptids/Abarimon.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abarimon",
+        "coordinates": [
+            32.2,
+            77.2
+        ]
     },
-
     {
         "id": "abath",
         "name": "Abath",
         "location": "Indonesia and Phuket Island, Thailand",
         "continent": "Asia",
         "description": "A supposed unicorn associated with Indonesia, described as having a single brown-gray horn on its forehead that was believed to counteract poison. Historical accounts mention horns purchased on what is now Phuket Island. The creature is explained as a misidentified rhinoceros, with its name derived from the Malay word for rhinoceros.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/7/75/Abath.jpg/revision/latest?cb=20160529210645",
-        "source": "https://cryptidz.fandom.com/wiki/Abath"
+        "image": "Images/Cryptids/abath.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abath",
+        "coordinates": [
+            7.9,
+            98.4
+        ]
     },
-
     {
         "id": "abbagoochie",
         "name": "Abbagoochie",
         "location": "Costa Rica and West Virginia, United States",
         "continent": "North America",
         "description": "A likely hoax creature resembling a mixture of an owl, a fox, and a deer. Nicknamed a \"dry land piranha,\" it supposedly eats animals much larger than itself and consumes itself if cornered. A story claims thirteen were introduced from Costa Rica into West Virginia in 1999 to control predators, but multiplied and began attacking livestock.",
-        "image": null,
-        "source": null
+        "image": "Images/Cryptids/noImage.png",
+        "source": null,
+        "coordinates": [
+            38.6,
+            -80.6
+        ]
     },
-
     {
         "id": "aberdeen-carcass",
         "name": "Aberdeen Carcass",
         "location": "Near Aberdeen, Scotland",
         "continent": "Europe",
         "description": "A mysterious carcass reportedly measuring 40 feet long that was found washed ashore near Aberdeen on July 21, 2011. Although some speculated that it belonged to a surviving prehistoric creature, veterinarians consulted by the Scottish Agricultural College believed it was a juvenile pilot whale.",
-        "image": null,
-        "source": null
+        "image": "Images/Cryptids/noImage.png",
+        "source": null,
+        "coordinates": [
+            57.15,
+            -2.1
+        ]
     },
-
     {
         "id": "aberdeen-wildman",
         "name": "Aberdeen Wildman",
         "location": "Aberdeen, Maryland, United States",
         "continent": "North America",
         "description": "An ape-like humanoid reportedly encountered in the 1980s. Witness Frank Bennett described a roughly six-foot-tall figure with bulging eyes, wearing a white dress shirt and blue slacks. It allegedly screamed, thrashed, and jumped ten feet into the trees before swinging away. A later search found no physical evidence.",
-        "image": null,
-        "source": null
+        "image": "Images/Cryptids/noImage.png",
+        "source": null,
+        "coordinates": [
+            39.51,
+            -76.16
+        ]
     },
-
     {
         "id": "abnauayu",
         "name": "Abnauayu",
         "location": "Caucasus Mountains, Russia",
         "continent": "Asia",
         "description": "A Bigfoot-like humanoid associated with remote woodlands and glaciers around the Caucasus Mountains. It is described as muscular and human-sized, with reddish-black hair, a low brow, reddish eyes, and high cheekbones. Reports describe garbled vocalizations and occasional use of sticks and rocks as tools or weapons.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/8/85/XYJ1tOY.jpg/revision/latest?cb=20140611213718",
-        "source": "https://cryptidz.fandom.com/wiki/Abnauayu"
+        "image": "Images/Cryptids/abnauayu.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abnauayu",
+        "coordinates": [
+            43.4,
+            42.5
+        ]
     },
-
     {
         "id": "abominable-swamp-slob",
         "name": "Abominable Swamp Slob",
         "location": "Swamplands of the United States, including reports from Murphysboro, Illinois",
         "continent": "North America",
         "description": "A regional name for Bigfoot-like creatures also called Skunk Apes. Reports describe a nocturnal humanoid between four and a half and twelve feet tall that inhabits wooded areas near streams and emits piercing shrieks. It allegedly chases or attacks people, while reported footprints vary considerably in size and number of toes.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/1/17/Abominable_swamp_slob.jpg/revision/latest?cb=20160205141856",
-        "source": "https://cryptidz.fandom.com/wiki/Abominable_Swamp_Slob"
+        "image": "Images/Cryptids/Abominable_swamp_slob.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abominable_Swamp_Slob",
+        "coordinates": [
+            37.76,
+            -89.34
+        ]
     },
-
     {
         "id": "abura-akago",
         "name": "Abura Akago",
         "location": "Omi Province, Japan",
         "continent": "Asia",
         "description": "A yokai whose name means \"oil baby.\" It appears as a floating fireball, enters houses, and transforms into a human child to lick oil from lamps or paper lanterns before departing as a fireball again. Folklore describes these beings as ghosts of people who stole oil during their lives and went unpunished.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/a/a1/Abura-akago.jpg/revision/latest?cb=20170505164724",
-        "source": "https://cryptidz.fandom.com/wiki/Abura_Akago"
+        "image": "Images/Cryptids/abura-akago.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abura_Akago",
+        "coordinates": [
+            35.18,
+            136.08
+        ]
     },
-
     {
         "id": "abura-sumashi",
         "name": "Abura Sumashi",
         "location": "Kusazumigoe mountain pass, Amakusa, Kumamoto Prefecture, Japan",
         "continent": "Asia",
         "description": "A spirit whose name means \"oil wringer,\" associated with a mountain pass on Amakusa. In a traditional story, it appears after an old woman tells her grandchild about it, declaring that it still visits the area. A popular illustrated depiction gives it a straw raincoat and a stony, potato-shaped head.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/6/6c/Abura-Sumashii.png/revision/latest?cb=20150406185822",
-        "source": "https://cryptidz.fandom.com/wiki/Abura_Sumashi"
+        "image": "Images/Cryptids/Abura-Sumashi.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abura_Sumashi",
+        "coordinates": [
+            32.42,
+            130.13
+        ]
     },
-
     {
         "id": "abyssal-rainbow-gar",
         "name": "Abyssal Rainbow Gar",
         "location": "North Atlantic Ocean off Bermuda, approximately 2,500 feet deep",
         "continent": "North America",
         "description": "An unidentified fish reported by William Beebe during a bathysphere dive in the early 1930s. He described four slender fish about four inches long, with pointed jaws, scarlet heads, blue bodies, and yellow tails, swimming upright together. Suggested explanations include an unidentified species or an optical illusion caused by condensation on the bathysphere window.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/5/53/Hidetoshi1.jpg/revision/latest?cb=20241205005452",
-        "source": "https://cryptidz.fandom.com/wiki/Abyssal_Rainbow_Gar"
+        "image": "Images/Cryptids/abyssal-rainbow-gar.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Abyssal_Rainbow_Gar",
+        "coordinates": [
+            32.0,
+            -64.6
+        ]
     },
-
     {
         "id": "achiyalabopa",
         "name": "Achiyalabopa",
         "location": "Pueblo traditions, United States",
         "continent": "North America",
         "description": "A huge celestial bird god from Pueblo mythology, described as having rainbow-colored feathers as sharp as knives. It is associated with the sky and creation and is said to kill those who disrespect it with a flap of its wings. Some interpretations connect it with the Thunderbird.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/e/eb/Water_Phoenix_by_Anglerfish5.jpg/revision/latest?cb=20150412001944",
-        "source": "https://cryptidz.fandom.com/wiki/Achiyalabopa"
+        "image": "Images/Cryptids/Achiyalabopa.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Achiyalabopa",
+        "coordinates": [
+            35.9,
+            -106.0
+        ]
     },
-    
     {
         "id": "achlis",
         "name": "Achlis",
         "location": null,
         "continent": "Unknown",
         "description": "An elk-like creature described by Pliny the Elder, said to have an oversized upper lip that forced it to graze backward. Its hind legs supposedly lacked joints, requiring it to sleep standing or leaning against trees. Hunters allegedly trapped it by partially cutting through its sleeping tree, causing it to fall and leaving it unable to rise quickly.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/0/0a/44739125_p.jpg/revision/latest?cb=20150412002511",
-        "source": "https://cryptidz.fandom.com/wiki/Achlis"
+        "image": "Images/Cryptids/achlis.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Achlis",
+        "coordinates": [
+            62.1,
+            15.0
+        ]
     },
-
     {
         "id": "adam-ayu",
         "name": "Adam-Ayu",
         "location": "Mountains of Central Asia",
         "continent": "Asia",
         "description": "A hairy wildman associated with the Almas, described as more human-like than ape-like, with a cone-shaped head, sparse body hair, large human-like teeth, and a strong unpleasant smell. Reports claim it can run as fast as a horse and swim in swift currents. It is said to be mainly nocturnal, live in ground holes with its mate, and eat small animals and vegetables.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/5/5e/Adam-ayu.png/revision/latest?cb=20140611214429",
-        "source": "https://cryptidz.fandom.com/wiki/Adam-ayu"
+        "image": "Images/Cryptids/noImage.png",
+        "source": "https://cryptidz.fandom.com/wiki/Adam-ayu",
+        "coordinates": [
+            41.9,
+            75.5
+        ]
     },
-
     {
         "id": "adam-dzhapais",
         "name": "Adam-Dzhapais",
         "location": "Eastern Pamir Mountains, Tajikistan, and the Kunlun Mountains and southern Xinjiang, China",
         "continent": "Asia",
         "description": "A hairy, human-like creature from Central Asia that may be a type of Almas. It reportedly communicates through muttering sounds, has sharp hearing, and is an excellent runner and swimmer. Accounts describe it making primitive tools from sticks and stones and washing its infants in clean, cold springs.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/a/a0/Apeman1.jpg/revision/latest?cb=20160516225841",
-        "source": "https://cryptidz.fandom.com/wiki/Adam-Dzhapais"
+        "image": "Images/Cryptids/adam-dzhapais.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adam-Dzhapais",
+        "coordinates": [
+            38.17,
+            73.96
+        ]
     },
-
     {
         "id": "adar-llwch-gwin",
         "name": "Adar Llwch Gwin",
         "location": "Wales",
         "continent": "Europe",
         "description": "Giant griffin-like birds from Welsh tradition, given to the warrior Drudwas ap Tryffin by his fairy wife. They understood human speech and obeyed their master's commands. When ordered to kill the first man to enter a battle against Arthur, they killed Drudwas himself after Arthur was delayed.",
-        "image": "https://static.wikia.nocookie.net/cryptidz/images/3/3e/Adar_llwch_gwin_by_thegreatomegadragon-d6gnmas.png/revision/latest?cb=20150323180013",
-        "source": "https://cryptidz.fandom.com/wiki/Adar_Llwch_Gwin"
+        "image": "Images/Cryptids/Adar_llwch_gwin.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adar_Llwch_Gwin",
+        "coordinates": [
+            52.75,
+            -3.75
+        ]
+    },
+    {
+        "id": "adaro",
+        "name": "Adaro",
+        "location": "Solomon Islands",
+        "continent": "Australia",
+        "description": "Dangerous sea spirits from Solomon Islands folklore. They are said to have gills behind their ears, tail fins in place of feet, and a spear-like projection on their heads. Stories describe them riding waterspouts along the paths of rainbows.",
+        "image": "Images/Cryptids/adaro.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adaro",
+        "coordinates": [
+            -9.45,
+            160.0
+        ]
+    },
+    {
+        "id": "adjule",
+        "name": "Adjule",
+        "location": "Sahara region, including western Mauritania",
+        "continent": "Africa",
+        "description": "A reported wild canine said to hunt in packs near the Sahara. Accounts describe it as having webbed feet and thick, reddish skin with a bluish tint. Some sightings may have been of African wild dogs.",
+        "image": "Images/Cryptids/Adjule.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adjule",
+        "coordinates": [
+            20.45,
+            -13.05
+        ]
+    },
+    {
+        "id": "adlet",
+        "name": "Adlet",
+        "location": "Greenland and the eastern Canadian Arctic",
+        "continent": "North America",
+        "description": "Creatures from Inuit folklore with human upper bodies and canine lower bodies. In one version of the legend, they are the children of a woman and a giant dog and roam the tundra in packs.",
+        "image": "Images/Cryptids/Adlet.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adlet",
+        "coordinates": [
+            67.0,
+            -53.5
+        ]
+    },
+    {
+        "id": "adze",
+        "name": "Adze",
+        "location": "Southern Togo",
+        "continent": "Africa",
+        "description": "A vampire-like being from Ewe folklore said to take the form of a firefly or another small insect to feed. Legends say it preys on children, can possess people, and returns to human form when captured.",
+        "image": "Images/Cryptids/Adze.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Adze",
+        "coordinates": [
+            6.35,
+            1.3
+        ]
+    },
+    {
+        "id": "afanc",
+        "name": "Afanc",
+        "location": "Wales",
+        "continent": "Europe",
+        "description": "A lake monster from Welsh folklore whose appearance varies across stories, sometimes resembling a crocodile or a beaver. In one tale, villagers chain it while it sleeps. In another, the hero Peredur uses a magical stone to see and defeat it.",
+        "image": "Images/Cryptids/Afanc.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Afanc",
+        "coordinates": [
+            52.25,
+            -3.8
+        ]
+    },
+    {
+        "id": "afonya",
+        "name": "Afonya",
+        "location": "Kola Peninsula, Russia",
+        "continent": "Europe",
+        "description": "A tall, gray-haired humanoid reportedly encountered by teenagers near Lake Lovozero in 1988. Witnesses described it as seven to eight feet tall, with reddish eyes and arms that reached its knees.",
+        "image": "Images/Cryptids/Afonya.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Afonya",
+        "coordinates": [
+            67.69,
+            35.94
+        ]
+    },
+    {
+        "id": "african-capybara",
+        "name": "African Capybara",
+        "location": "Congo region, Central Africa",
+        "continent": "Africa",
+        "description": "An unconfirmed animal reported by explorer H. M. Stanley, who described it as a rodent resembling a young pig. The name reflects its supposed resemblance to a capybara, the animal shown in the accompanying image.",
+        "image": "Images/Cryptids/Capybara.webp",
+        "source": "https://cryptidz.fandom.com/wiki/African_capybara",
+        "coordinates": [
+            -0.65,
+            20.05
+        ]
+    },
+    {
+        "id": "african-peacock",
+        "name": "African Peacock",
+        "location": "Democratic Republic of the Congo",
+        "continent": "Africa",
+        "description": "Also called the Congo peafowl, this former cryptid was formally described by ornithologist James P. Chapin in 1936 after he matched feathers from the Congo to museum specimens. It has iridescent plumage and a shorter tail than its Asian relatives.",
+        "image": "Images/Cryptids/african-peacock.webp",
+        "source": "https://cryptidz.fandom.com/wiki/African_Peacock",
+        "coordinates": [
+            -1.05,
+            28.4
+        ]
+    },
+    {
+        "id": "aglebemu",
+        "name": "Aglebemu",
+        "location": "St. John River or Penobscot River",
+        "continent": "North America",
+        "description": "A giant water monster from Wabanaki folklore said to have blocked a river and caused a drought. The hero Glooskap defeated Aglebemu and turned it into a bullfrog.",
+        "image": "Images/Cryptids/aglebemu.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Aglebemu",
+        "coordinates": [
+            44.85,
+            -68.7
+        ]
+    },
+    {
+        "id": "agogwe",
+        "name": "Agogwe",
+        "location": "Tanzania and the Democratic Republic of the Congo",
+        "continent": "Africa",
+        "description": "A small, humanlike creature reportedly covered in reddish-brown hair and seen walking upright. In an early account, William Hichens said he saw two of these creatures near Tanzania's Wembare Plains.",
+        "image": "Images/Cryptids/Agogwe.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Agogwe",
+        "coordinates": [
+            -5.9,
+            29.95
+        ]
+    },
+    {
+        "id": "agrios-anthropos",
+        "name": "Agrios Anthropos",
+        "location": "Western Libya",
+        "continent": "Africa",
+        "description": "A hair-covered figure from reports in western Libya, described as humanlike or resembling a gorilla. One proposed explanation is that the accounts described a person with hypertrichosis, the condition depicted in the accompanying image.",
+        "image": "Images/Cryptids/Agrios.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Agrios_Anthropos",
+        "coordinates": [
+            28.55,
+            11.0
+        ]
+    },
+    {
+        "id": "agta",
+        "name": "Agta",
+        "location": "Eastern Visayas, Philippines",
+        "continent": "Asia",
+        "description": "A tall, tree-dwelling figure from Filipino folklore, often depicted smoking a cigar. Stories describe it playing tricks on people and sometimes knocking down trees to stop fishermen from going out to sea.",
+        "image": "Images/Cryptids/Agta.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Agta",
+        "coordinates": [
+            11.25,
+            124.98
+        ]
+    },
+    {
+        "id": "ah-een-meelow",
+        "name": "Ah-Een-Meelow",
+        "location": "Ramat Bay, New Ireland, Papua New Guinea",
+        "continent": "Australia",
+        "description": "A sea serpent reportedly seen near the coast of New Ireland. It was described as about 50 feet long, with a python-like head, a frill along its back, and four humps that rose and fell as it swam.",
+        "image": "Images/Cryptids/ah-een-meelow.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Ah-Een-Meelow",
+        "coordinates": [
+            -3.57,
+            152.36
+        ]
+    },
+    {
+        "id": "ahuitzotl",
+        "name": "Ahuitzotl",
+        "location": "Southwestern Mexico",
+        "continent": "North America",
+        "description": "A creature from Aztec and Maya mythology said to inhabit rivers and wetlands. It resembles a small dog with short ears, markings on its head, and a hand at the end of its tail.",
+        "image": "Images/Cryptids/Ahuitzotl.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Ahuitzotl",
+        "coordinates": [
+            17.55,
+            -99.5
+        ]
+    },
+    {
+        "id": "baclou",
+        "name": "Baclou",
+        "location": "French Guiana",
+        "continent": "South America",
+        "description": "A gnome-like being from Guianese folklore with the body of a child. One story says it hatches from an egg kept under a person's arm for seven days around Easter. It is said to bring wealth to its owner and sometimes possess people.",
+        "image": "Images/Cryptids/baclou.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Baclou",
+        "coordinates": [
+            4.7,
+            -53.15
+        ]
+    },
+    {
+        "id": "baital",
+        "name": "Baital",
+        "location": "India",
+        "continent": "Asia",
+        "description": "A half-human, half-bat being from Hindu folklore said to hang from a mimosa tree and inhabit corpses. In a well-known tale, it challenges King Vikram with a series of riddles before warning him of a plot against his life.",
+        "image": "Images/Cryptids/Baital.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Baital",
+        "coordinates": [
+            23.3,
+            79.9
+        ]
+    },
+    {
+        "id": "batsquatch",
+        "name": "Batsquatch",
+        "location": "Mount St. Helens and Pierce County, Washington, United States",
+        "continent": "North America",
+        "description": "A flying creature reportedly seen near Mount St. Helens after the 1980 eruption. A driver in Pierce County said he encountered a nine-foot-tall creature with blue fur and bat-like wings after his truck stalled in 1994.",
+        "image": "Images/Cryptids/Batsquatch.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Batsquatch",
+        "coordinates": [
+            46.2,
+            -122.18
+        ]
+    },
+    {
+        "id": "bawokozi",
+        "name": "Bawokozi",
+        "location": "Steytlerville, Eastern Cape, South Africa",
+        "continent": "Africa",
+        "description": "Also called the Steytlerville Monster, this shapeshifter was the subject of local reports in 2011. Witnesses claimed to see a human figure transform into animals, including a pig, a bat, and a dog the size of a cow.",
+        "image": "Images/Cryptids/Bawokozi.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Bawokozi",
+        "coordinates": [
+            -33.33,
+            24.35
+        ]
+    },
+    {
+        "id": "shore-laddie",
+        "name": "Shore Laddie",
+        "location": "Westfjords, Iceland",
+        "continent": "Europe",
+        "description": "Also called the Fjorulalli or Beach Walker, this ram-sized coastal creature is said to have gray-brown fur covered in mussels and barnacles that scrape or rattle as it walks. Some accounts give it hooves, while others describe webbed feet.",
+        "image": "Images/Cryptids/shore-laddie.webp",
+        "source": "https://cryptidz.fandom.com/wiki/Shore_Laddie",
+        "coordinates": [
+            65.7,
+            -21.95
+        ]
     }
-
-
 ]
